@@ -1,0 +1,318 @@
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080707;
+    color: #f5eeee;
+    font-family: Georgia, serif;
+    overflow-x: hidden;
+}
+
+/* BACKGROUND STARS */
+
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+    background:
+      radial-gradient(circle at 20% 20%, #581018 1px, transparent 2px),
+      radial-gradient(circle at 80% 60%, #a21d2b 1px, transparent 2px),
+      radial-gradient(circle at 50% 80%, #67101c 1px, transparent 2px);
+    background-size: 110px 110px, 150px 150px, 190px 190px;
+    opacity: 0.65;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #391017;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.logo {
+    color: #ef5968;
+}
+
+.player {
+    color: #a9a0a0;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.eyebrow {
+    color: #e45b6b;
+    letter-spacing: 4px;
+    font: 11px Arial, sans-serif;
+    margin-bottom: 22px;
+}
+
+h1 {
+    font-size: clamp(38px, 8vw, 85px);
+    line-height: 1.15;
+    max-width: 850px;
+}
+
+h1 span {
+    display: block;
+    color: #e34255;
+    text-shadow: 0 0 25px #a6192b;
+}
+
+.subtitle {
+    color: #c0aaaa;
+    margin: 25px 0 35px;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* BUTTONS */
+
+button {
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.main-btn {
+    padding: 17px 30px;
+    color: white;
+    background: #9f172a;
+    border: 1px solid #e94c60;
+    box-shadow: 0 0 20px #721321;
+    border-radius: 4px;
+}
+
+.main-btn:hover {
+    background: #d12c43;
+    transform: translateY(-3px);
+    box-shadow: 0 0 30px #d12c43;
+}
+
+.small-text {
+    color: #786c6c;
+    font: 11px Arial, sans-serif;
+    margin-top: 22px;
+}
+
+/* GAME CARD */
+
+.game-card,
+.reason-box,
+.letter-card {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 35px;
+    border: 1px solid #571622;
+    background: linear-gradient(145deg, #170a0d, #0c090a);
+    border-radius: 10px;
+    text-align: center;
+}
+
+h2 {
+    font-size: clamp(25px, 5vw, 38px);
+    margin-bottom: 25px;
+}
+
+h2 span {
+    color: #ed5265;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+    margin: 35px 0;
+}
+
+.stats h3 {
+    font-size: 27px;
+    color: #f05265;
+}
+
+.stats p {
+    font: 10px Arial, sans-serif;
+    color: #a99a9a;
+    margin-top: 10px;
+    letter-spacing: 1px;
+}
+
+.quest-text {
+    color: #d9b9bd;
+    line-height: 1.8;
+}
+
+/* REASONS */
+
+.reasons,
+.letter,
+.final {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.reason-box {
+    min-height: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.heart {
+    color: #ed4259;
+    font-size: 35px;
+    animation: heartbeat 1.2s infinite;
+}
+
+#reasonText {
+    line-height: 1.8;
+    color: #ead5d8;
+}
+
+.secondary-btn {
+    padding: 14px 25px;
+    background: transparent;
+    border: 1px solid #d83b50;
+    color: white;
+    border-radius: 4px;
+}
+
+.secondary-btn:hover {
+    background: #a51b30;
+}
+
+.counter {
+    margin-top: 20px;
+    color: #99898b;
+    font: 12px Arial, sans-serif;
+}
+
+/* LETTER */
+
+.letter-card {
+    text-align: left;
+    line-height: 2;
+    color: #d9c4c7;
+}
+
+.letter-card p {
+    margin-bottom: 18px;
+}
+
+.letter-title {
+    color: #f05a6c;
+    font-size: 22px;
+}
+
+.signature {
+    color: #f05a6c;
+    text-align: right;
+    margin-top: 30px;
+}
+
+/* FINAL SECTION */
+
+.cake {
+    font-size: 90px;
+    margin: 30px 0;
+    filter: drop-shadow(0 0 15px #9e1b31);
+}
+
+#finalMessage {
+    color: #d5b7bc;
+    margin-bottom: 30px;
+}
+
+.ending {
+    display: none;
+    color: #ff8291;
+    line-height: 2;
+    margin-top: 30px;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    color: #e34d60;
+    font: 11px Arial, sans-serif;
+    letter-spacing: 2px;
+    border-top: 1px solid #391017;
+}
+
+footer span {
+    display: inline-block;
+    margin-top: 12px;
+    color: #746568;
+}
+
+/* ANIMATIONS */
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 20px 5%;
+        font-size: 8px;
+        gap: 10px;
+    }
+
+    .game-card {
+        margin: 25px 15px;
+        padding: 25px 15px;
+    }
+
+    .stats {
+        gap: 8px;
+    }
+
+    .stats h3 {
+        font-size: 21px;
+    }
+
+    .stats p {
+        font-size: 8px;
+    }
+
+    .letter-card {
+        padding: 25px 20px;
+        margin: 25px 5px;
+    }
+
+    .reasons, .letter, .final {
+        padding: 65px 15px;
+    }
+}
